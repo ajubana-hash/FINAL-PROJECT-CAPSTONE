@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Young Chef's Society</title>
+
+    <style>
+        body {
+            background-color: #FFF0F5;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .banner {
+            height: 130px;
+            background-image: url("banner.jpeg");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            position: relative;
+            padding: 0 30px;
+            box-sizing: border-box;
+        }
+
+        .banner-girl {
+            position: absolute;
+            left: 15px;
+            bottom: 0;
+            height: 100%;
+        }
+
+        .banner-girl img {
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .banner h1 {
+            color: #D96C91;
+            background-color: #FFE4EC;
+            padding: 12px 20px;
+            border-radius: 15px;
+            font-size: 25px;
+            margin: 0;
+        }
+
+        .logo {
+            width: 95px;
+            height: 95px;
+            object-fit: contain;
+            margin-left: 15px;
+        }
+
+        .menu {
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+            background-color: white;
+            padding: 15px;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+
+        .menu-item {
+            position: relative;
+        }
+
+        .menu-item > a {
+            text-decoration: none;
+            color: #D96C91;
+            font-weight: bold;
+            padding: 10px 15px;
+            border-radius: 10px;
+        }
+
+        .menu-item > a:hover {
+            background-color: #FFE4EC;
+        }
+
+        .submenu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            min-width: 150px;
+            background-color: white;
+            border: 2px solid #F5B6CA;
+            border-radius: 10px;
+            padding: 8px;
+            z-index: 10;
+        }
+
+        .submenu button {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            background-color: white;
+            border: none;
+            color: #D96C91;
+            border-radius: 7px;
+            font-family: inherit;
+            font-size: 15px;
+            text-align: left;
+            cursor: pointer;
+        }
+
+        .submenu button:hover {
+            background-color: #FFE4EC;
+        }
+
+        .menu-item:hover .submenu {
+            display: block;
+        }
+
+        .container {
+            background: linear-gradient(#FFE4EC, #FFF0F5);
+            border-radius: 20px;
+            padding: 25px;
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-around;
+            gap: 25px;
+        }
+
+        .club-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 350px;
+            flex-shrink: 0;
+        }
+
+        .club-photo {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border: 4px solid white;
+            border-radius: 15px;
+        }
+
+        .description {
+            width: 100%;
+            color: #805365;
+            line-height: 1.7;
+        }
+
+        .description h2 {
+            color: #D96C91;
+        }
+
+        .girl {
+            width: 100%;
+            max-width: 550px;
+            height: auto;
+            object-fit: contain;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="banner">
+
+        <div class="banner-girl">
+            <img src="bannergirl.png" alt="Girl">
+        </div>
+
+        <h1>YOUNG CHEF'S SOCIETY</h1>
+
+        <img src="logo.png" class="logo" alt="Logo">
+
+    </div>
+
+    <nav class="menu">
+
+        <div class="menu-item">
+            <a href="about.html">ABOUT</a>
+
+            <div class="submenu">
+                <button type="button">Our Club</button>
+                <button type="button">Our Mission</button>
+                <button type="button">Activities</button>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <a href="gallery.html">GALLERY</a>
+
+            <div class="submenu">
+                <button type="button">Club Photos</button>
+                <button type="button">Events</button>
+                <button type="button">Recipes</button>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <a href="contact.html">CONTACT US</a>
+
+            <div class="submenu">
+                <button type="button">Contact Details</button>
+                <button type="button">Join Our Club</button>
+            </div>
+        </div>
+
+    </nav>
+
+    <div class="container">
+
+        <div class="club-section">
+
+            <img src="club.jpg" class="club-photo" alt="Young Chef's Society">
+
+            <div class="description">
+
+                <h2>Young Chef's Society </h2>
+
+                <p>
+                    Interested and passionate about cooking? You went to the right place: "Young Chef's Society"! It is an organization, a club that everyone is free to join. This place will enhance your cooking skills, expand your knowledge, and help you use your talent.
+                </p>
+
+                <p>
+                    Our community will help you develop your skills and learn recipes that you can share with your family, friends, and keep for yourself. A basic skill we need in life that will help us get through life.
+                </p>
+
+                <p>
+                    It's not only about cooking, but it also teaches us safety, maintaining cleanliness, reducing food waste, and more. You can make friends while at it and help each other out.
+                </p>
+
+            </div>
+
+        </div>
+
+        <img src="girl.png" class="girl" alt="Cooking Girl">
+
+    </div>
+
+</body>
+</html>

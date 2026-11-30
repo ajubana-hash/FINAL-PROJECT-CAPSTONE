@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cooking Gallery</title>
+
+    <style>
+        body {
+            background: linear-gradient(to bottom right, #ffe4ef, #f4b6ce, #fff0f5);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #a64d79;
+        }
+
+        p {
+            color: #9c5575;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        .container {
+            position: relative;
+            max-width: 550px;
+            margin: auto;
+            padding: 12px;
+            background-color: #fff5f9;
+            border: 3px solid #d98aaa;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #dba2b9;
+        }
+
+        .mySlides {
+            display: none;
+        }
+
+        .mySlides img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border: 3px solid #e8a7c1;
+            border-radius: 6px;
+        }
+
+        .prev, .next {
+            cursor: pointer;
+            position: absolute;
+            top: 45%;
+            padding: 12px;
+            color: white;
+            background-color: #d98aaa;
+            font-size: 20px;
+            font-weight: bold;
+            border-radius: 5px;
+            user-select: none;
+        }
+
+        .next {
+            right: 12px;
+        }
+
+        .prev {
+            left: 12px;
+        }
+
+        .prev:hover, .next:hover {
+            background-color: #b85e87;
+        }
+
+        .numbertext {
+            color: white;
+            background-color: #c87899;
+            padding: 8px;
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            border-radius: 5px;
+        }
+
+        .fade {
+            animation: fade 0.8s;
+        }
+
+        @keyframes fade {
+            from {opacity: 0.4}
+            to {opacity: 1}
+        }
+
+        .row {
+            display: flex;
+            gap: 8px;
+            margin-top: 12px;
+        }
+
+        .column {
+            flex: 1;
+        }
+
+        .demo {
+            width: 100%;
+            height: 65px;
+            object-fit: cover;
+            opacity: 0.6;
+            cursor: pointer;
+            border: 2px solid #e8a7c1;
+            border-radius: 5px;
+        }
+
+        .active, .demo:hover {
+            opacity: 1;
+            border: 2px solid #b85e87;
+        }
+
+        .caption-container {
+            background-color: #e8a7c1;
+            color: white;
+            padding: 5px;
+            margin-top: 10px;
+            border-radius: 5px;
+        }
+
+        .back-button {
+            display: inline-block;
+            background-color: #d98aaa;
+            color: white;
+            padding: 10px 30px;
+            text-decoration: none;
+            border: 2px solid #b85e87;
+            border-radius: 8px;
+            font-size: 15px;
+            margin-top: 20px;
+        }
+
+        .back-button:hover {
+            background-color: #b85e87;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Cooking Gallery</h1>
+    <p>A collection of our delicious creations!</p>
+
+    <div class="container">
+
+        <div class="mySlides fade">
+            <div class="numbertext">1 / 5</div>
+            <img src="cook1.jpg">
+        </div>
+
+        <div class="mySlides fade">
+            <div class="numbertext">2 / 5</div>
+            <img src="cook2.jpg">
+        </div>
+
+        <div class="mySlides fade">
+            <div class="numbertext">3 / 5</div>
+            <img src="cook3.jpg">
+        </div>
+
+        <div class="mySlides fade">
+            <div class="numbertext">4 / 5</div>
+            <img src="cook4.jpg">
+        </div>
+
+        <div class="mySlides fade">
+            <div class="numbertext">5 / 5</div>
+            <img src="cook5.jpg">
+        </div>
+
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+        <div class="caption-container">
+            <p id="caption">Cooking Picture 1</p>
+        </div>
+
+        <div class="row">
+
+            <div class="column">
+                <img class="demo" src="cook1.jpg" onclick="currentSlide(1)">
+            </div>
+
+            <div class="column">
+                <img class="demo" src="cook2.jpg" onclick="currentSlide(2)">
+            </div>
+
+            <div class="column">
+                <img class="demo" src="cook3.jpg" onclick="currentSlide(3)">
+            </div>
+
+            <div class="column">
+                <img class="demo" src="cook4.jpg" onclick="currentSlide(4)">
+            </div>
+
+            <div class="column">
+                <img class="demo" src="cook5.jpg" onclick="currentSlide(5)">
+            </div>
+
+        </div>
+
+    </div>
+
+    <a href="Capstone.html" class="back-button">Back</a>
+
+    <script>
+
+        let slideIndex = 1;
+        showSlides(slideIndex);
+
+        function plusSlides(n) {
+            showSlides(slideIndex += n);
+        }
+
+        function currentSlide(n) {
+            showSlides(slideIndex = n);
+        }
+
+        function showSlides(n) {
+            let i;
+            let slides = document.getElementsByClassName("mySlides");
+            let dots = document.getElementsByClassName("demo");
+            let captionText = document.getElementById("caption");
+
+            if (n > slides.length) {
+                slideIndex = 1;
+            }
+
+            if (n < 1) {
+                slideIndex = slides.length;
+            }
+
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+
+            for (i = 0; i < dots.length; i++) {
+                dots[i].className = dots[i].className.replace(" active", "");
+            }
+
+            slides[slideIndex - 1].style.display = "block";
+            dots[slideIndex - 1].className += " active";
+
+            captionText.innerHTML = "Cooking Picture " + slideIndex;
+        }
+
+    </script>
+
+</body>
+</html>

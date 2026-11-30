@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us and Club Officers</title>
+
+    <style>
+        body {
+            background: linear-gradient(to bottom right, #ffe4ef, #f4b6ce, #fff0f5);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 30px;
+            margin: 0;
+        }
+
+        h1 {
+            color: #a64d79;
+            font-size: 32px;
+        }
+
+        h2 {
+            color: #b85e87;
+            margin-bottom: 20px;
+        }
+
+        p {
+            color: #9c5575;
+        }
+
+        .main-container {
+            max-width: 750px;
+            margin: auto;
+            background-color: #fff5f9;
+            padding: 25px;
+            border: 3px solid #d98aaa;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px #dba2b9;
+        }
+
+        .officers {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .officer-card {
+            background: linear-gradient(to bottom, #fff0f5, #fbd4e3);
+            border: 2px solid #e8a7c1;
+            border-radius: 10px;
+            padding: 18px;
+            transition: 0.3s;
+        }
+
+        .officer-card:hover {
+            transform: translateY(-5px);
+            background: #fce0eb;
+            box-shadow: 0 4px 10px #dba2b9;
+        }
+
+        .position {
+            color: #b85e87;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .name {
+            color: #87415f;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .contact-section {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #ffeaf2;
+            border: 2px dashed #d98aaa;
+            border-radius: 12px;
+        }
+
+        .contact-section h2 {
+            margin-top: 0;
+        }
+
+        .contact-info {
+            color: #87415f;
+            line-height: 1.9;
+            font-size: 15px;
+        }
+
+        .contact-link {
+            display: inline-block;
+            color: white;
+            background-color: #d98aaa;
+            padding: 10px 20px;
+            text-decoration: none;
+            border: 2px solid #b85e87;
+            border-radius: 8px;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+        .contact-link:hover {
+            background-color: #b85e87;
+        }
+
+        .back-button {
+            display: inline-block;
+            background-color: #d98aaa;
+            color: white;
+            padding: 10px 30px;
+            text-decoration: none;
+            border: 2px solid #b85e87;
+            border-radius: 8px;
+            margin-top: 25px;
+        }
+
+        .back-button:hover {
+            background-color: #b85e87;
+        }
+
+        @media screen and (max-width: 500px) {
+            .officers {
+                grid-template-columns: 1fr;
+            }
+
+            body {
+                padding: 15px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Contact Us</h1>
+    <p>Get to know the our morderators!</p>
+
+    <div class="main-container">
+
+        <h2>CLUB OFFICERS</h2>
+
+        <div class="officers">
+
+            <div class="officer-card">
+                <div class="position">MAYOR</div>
+                <div class="name">Ayumi Hanawa</div>
+            </div>
+
+            <div class="officer-card">
+                <div class="position">VICE MAYOR</div>
+                <div class="name">Atasha Buling</div>
+            </div>
+
+            <div class="officer-card">
+                <div class="position">SECRETARY</div>
+                <div class="name">Raizza Asombrado</div>
+            </div>
+
+            <div class="officer-card">
+                <div class="position">TREASURER</div>
+                <div class="name">Sophia Delfin</div>
+            </div>
+
+            <div class="officer-card">
+                <div class="position">AUDITOR</div>
+                <div class="name">Mika Tordilla</div>
+            </div>
+
+            <div class="officer-card">
+                <div class="position">P.R.O.</div>
+                <div class="name">Luciela Marquez</div>
+            </div>
+
+            <div class="officer-card">
+                <div class="position">SGT. AT ARMS</div>
+                <div class="name">Yana Tayag</div>
+            </div>
+
+        </div>
+
+        <div class="contact-section">
+
+            <h2>CONTACT INFORMATION</h2>
+
+            <div class="contact-info">
+                <b>Telephone Numbers:</b><br>
+                02 8981 8474<br>
+                02 8866 7364<br><br>
+
+                <b>Mobile Numbers:</b><br>
+                0968 150 1964<br>
+                0968 190 1964<br><br>
+
+                <b>Address:</b><br>
+                Colegio de Sta Rosa-Makati, Inc.
+            </div>
+
+            <a href="https://csr.edu.ph/CONTACT-US.html"
+               target="_blank" class="contact-link">
+                Visit School Contact Page
+            </a>
+
+        </div>
+
+    </div>
+
+    <a href="Capstone.html" class="back-button">Back</a>
+
+</body>
+</html>
